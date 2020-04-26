@@ -1,5 +1,9 @@
 
-# 20180702
+### 20180702
+
+#160
+
+zserge/webview/issues/#160
 
 > Webview is almost one year old, and so far I have received a vast amount of positive feedback  . But you may have noticed that the development has been slowed down - I have relocated and found a new job, so I'm now mostly a weekend contributor. But I'm pretty sure this project will remain successful if we carefully set the right goals.
 > 
@@ -51,7 +55,9 @@
 
 
 
-# 20200106
+### 20200106
+
+zserge/webview/#305
 
 > # webview design proposal and roadmap
 >
