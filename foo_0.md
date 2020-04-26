@@ -1,3 +1,58 @@
+
+# 20180702
+
+> Webview is almost one year old, and so far I have received a vast amount of positive feedback  . But you may have noticed that the development has been slowed down - I have relocated and found a new job, so I'm now mostly a weekend contributor. But I'm pretty sure this project will remain successful if we carefully set the right goals.
+> 
+> Webview is a small simple project, and size/simplicity is one of its biggest advantages. Small projects are easy to understand, easy to maintain, easy to contribute to.
+> 
+> With this in mind I have to make a decision that webview will remain small and never will become a full-featured alternative to Electron (but don't be disappointed too soon!). Webview should support extensions to let other developers adjust it to their needs. Probably not in the sense of DLL plugins, but in a way how https://suckless.org do it.
+> 
+> Let's think about the scope of webview project. As I can tell from the feedback, the primary use case is making GUI apps with web technologies and native languages behind the UI (such as Go, Rust, C++, Python etc). To make a web UI we need a native OS window and a full sized child view in it, which is a webview. Next, we should provide a way to interact with JS code inside the webview from the
+> native language and we are done. That's webview project core. No bells and whistles.
+> 
+> **Summing up:** Most of the UI-related issues will be closed as wontfix. Some functionality will be removed. Some APIs will be changed. But don't be scared.
+> 
+> Webview core is a single header C99 file and it's very convenient for making bindings, because not many people today are happy to write a full-featured GUI app in C. I plan to freeze the API as we reach 1.0 version, so if you have a favourite programming language - please write bindings for webview library and publish them, it should be easy for you to maintain the bindings once they are written and the core API is stable. Some of you might remember my intention to include all bindings in the same core repo, but unfortunately I have to take my words back, because I now believe it would be much more beneficial for both parties to separate core repo from the bindings repositories. I will still be glad to provide any help to the bindings writers and I will include every link to every bindings at the top of README so that new users would immediately follow to your repo and read the documentation/instructions there. If possible - please link back to the core repo, not for cross-promotion, but to help people find the C source code behind the bindings and submit corresponding issues here.
+> 
+> **Summing up:** I will maintain C, C++ and Go bindings. The rest of the languages are very much welcome, but should be in separate repos.
+> 
+> Another brilliant idea by @Boscop was to let people embed webview into their own native windows. This will become a public API soon. App writer will be able create a native window of his taste (with transparency, menu, round corners, tray, other child views etc) and let webview library inject webview into it. This will keep the core library small and gives the developers full control over their windows. By default webview will create its own simple native window and will expose its "handle" so that app developers could still customize it (e.g. resize programmatically, minimize, hide, get window title etc).
+> 
+> Of course it will require each developer to write window code for all three OSes. So if you have written something - please make it a single-header library compatible with webview and let us know about your solution. It can be an issue, or we can maintain a wiki page with all such "patches" listed, so if another person gets into the same problem - the solution will always be at hand.
+> 
+> I will remove fullscreen API from the webview and convert that into an extension to show how it could look like. Also, if some extensions are very much used by the majority of the app writers - there is a chance they will be included in the main repo, but as separate files.
+> 
+> One such file will be `webview_dialog.h`, which will decouple dialog API from the core webview API.
+> 
+> The only window-related API left in the core library will be `webview_set_title`, because it's used by every single app anyway.
+> 
+> Some bigger extensions such as tray or notifications can probably be implemented as external libraries (for example see https://github.com/zserge/tray) and they will work as long as they share the main loop with webview library.
+> 
+> **Summing up:** It will be possible to inject webviews into custom native windows. Also, native window handle will be exposed by the core library so you can customize it further. Developers can write and share their "native window extensions" to bring more functionality to the native window.
+> 
+> Let's make it more specific. We are going towards v1.0 milestone when we can freeze the API. I will mark the current version as `0.1.0` tag to indicate the fragility of its API. I will change the APIs to expose/provide native window handle and remove functionality that can be achieved by native window
+> extensions (e.g. fullscreen API and window color APIs).
+> 
+> For the long-term roadmap I would like to see implemented:
+> 
+> * ~WKWebView on MacOS (hopefully, for 1.0 milestone)~
+> * ~Better RPC between native code and JS in C/C++ (without using external dependencies such as json parsers)~
+> * ~CEF browser engine support (already got it working on Linux, build system is the biggest pain) - WONTFIX, out of scope~
+> * ~Edge browser engine support (help wanted)~
+> * Android and iOS support (again, build system is the biggest question)
+> * Better build system for Go (to build/test/pack apps without writing custom bash scripts)
+> * Better CMake support (I find cmake totally counter-intuitive so I am afraid I can't make it much better than it is now)
+> * Dialogs should support file extension filter, default file name, support multiple files, maybe more dialog types should be provided - since it's an extension now it can be expanded a little bit without bloating the core library.
+> * Tests, tests, tests.
+> 
+> **But what is more important - webview should remain small to be maintainable.** If you have a use case that can be resolved by writing some additional header file and/or Go file - please open an issue, attach your code and probably close it, so that other users could follow your steps.
+
+
+
+
+
+# 20200106
+
 > # webview design proposal and roadmap
 >
 > TLDR: modern C++ as a primary language, no IE, JSON RPC for native function bindings, prebuilt DLLs for Windows, plans for webview org.
