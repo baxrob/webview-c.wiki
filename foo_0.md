@@ -1,8 +1,4 @@
 
-### 20180702
-https://github.com/zserge/webview/issues/160
-
-
 
 ### 20200106
 
@@ -143,5 +139,9 @@ https://github.com/zserge/webview/issues/305
 > 
 > I would be glad to hear any feedback about the branch `webview-x`, and if someone feels confident to become a maintainer at this point - please let me know.
 
+
+
+### 20180702
+https://github.com/zserge/webview/issues/160
 
 
