@@ -141,7 +141,3 @@ https://github.com/zserge/webview/issues/305
 
 
 
-### 20180702
-https://github.com/zserge/webview/issues/160
-
-
