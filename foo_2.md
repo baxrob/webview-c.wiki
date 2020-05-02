@@ -3,44 +3,47 @@
 
 soc:
 
-ancil:
+core: (small and smaller)
+- c [++, go, build/sys/ci-related]
+- "windowings" (ever in motion)
+  - gnome/gtk
+  - mac/nextstep/uikit/watchkit
+  - win/ole/com/whatever-the-heck
+
+
+ancillary:
+- %extensions
 - docs
-- bindings
 - examples : tests
   - www features
   - build mechanisms
   - boilerplate, scaffolding
-- %extensions
+- bindings [what does swig not do?]
 
-core:
-- c / ++ (go, sh, make)
-- gtk
-- mac ns/wk
-- win ole/??
 
 %extensions:
 - www dialogs
   - alert, confirm, prompt
-  - file accepts : mime-types [from surf, chromium, ietf]
+  - file choose/download / accepts : mime-types [from surf, chromium, ietf]
   - usermedia/etc permissions
-- mshtml support
+- mshtml api
 - packaging
-  - www (b64, xxd)
+  - www (b64, xxd, bundled/ing)
   - app/sys
-- i/o related
+- ui i/o related
   - txary, input, form-ctrl : focus mgt
-  - kbd : sys/reserved rel 
-  - ime
+  - kbd : re sys/reserved
+  - input method editor/s
   - axy/a11y
   - fonts  : availability, load timing
 - read/write related
   - file/os ops (bridging)
-  - www ops
-  - storage [eg, safari 7-day expiry]
+  - www ops (choose/download)
+  - storage [eg, safari 7-day expiry..]
 - sys win mgt
   - fullscreen
   - tray/bar integration
-  - notifications
+  - notifications [vs www]
   - sys window bg/alpha
   - sys window chrome/decoration/opts : resize-targets, corner-radius, etc?
 - diagnotic related
