@@ -1,7 +1,7 @@
 
 ..
 
-soc:
+separation/s of concerns:
 
 core: (small and smaller)
 - c [++, go, build/sys/ci-related]
@@ -24,22 +24,12 @@ ancillary:
 %extensions:
 - www dialogs
   - alert, confirm, prompt
-  - file choose/download / accepts : mime-types [from surf, chromium, ietf]
+  - file choose/download - accepts : mime-types [from surf, chromium, ietf]
   - usermedia/etc permissions
 - mshtml api
 - packaging
   - www (b64, xxd, bundled/ing)
   - app/sys
-- ui i/o related
-  - txary, input, form-ctrl : focus mgt
-  - kbd : re sys/reserved
-  - input method editor/s
-  - axy/a11y
-  - fonts  : availability, load timing
-- read/write related
-  - file/os ops (bridging)
-  - www ops (choose/download)
-  - storage [eg, safari 7-day expiry..]
 - sys win mgt
   - fullscreen
   - tray/bar integration
@@ -50,6 +40,16 @@ ancillary:
   - js console intercept/redirect
   - ua devtools avaiability & mgt
   - sys console interoperation
+- read/write related
+  - file/os ops (bridging)
+  - www ops (choose/download)
+  - storage [eg, safari 7-day expiry..]
+- ui i/o related
+  - txary, input, form-ctrl : focus mgt
+  - kbd : re sys/reserved
+  - input method editor/s
+  - axy/a11y
+  - fonts  : availability, load timing
 - qt-webkit ...
 - installed browsers
 - n-parallel browser / driver / etc
