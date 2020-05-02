@@ -27,23 +27,23 @@ ancillary:
   - file choose/download - accepts : mime-types [from surf, chromium, ietf]
   - usermedia/etc permissions
 - mshtml api
-- packaging
-  - www (b64, xxd, bundled/ing)
-  - app/sys
 - sys win mgt
   - fullscreen
   - tray/bar integration
   - notifications [vs www]
-  - sys window bg/alpha
-  - sys window chrome/decoration/opts : resize-targets, corner-radius, etc?
+  - bg/alpha
+  - chrome/decoration/opts : resize-targets, corner-radius, etc?
 - diagnotic related
   - js console intercept/redirect
   - ua devtools avaiability & mgt
   - sys console interoperation
 - read/write related
   - file/os ops (bridging)
-  - www ops (choose/download)
-  - storage [eg, safari 7-day expiry..]
+  - www ops [open/download location, defaulting]
+  - www storage [eg, safari 7-day expiry..]
+- packaging
+  - www (b64, xxd, bundled/ing)
+  - app/sys
 - ui i/o related
   - txary, input, form-ctrl : focus mgt
   - kbd : re sys/reserved
