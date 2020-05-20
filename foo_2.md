@@ -1,9 +1,7 @@
 
-..
+## separation/s of concerns:
 
-separation/s of concerns:
-
-core: (small and smaller)
+### core: (small and smaller)
 - c [++, build/sys/ci-related]
 - "windowings" (ever in motion)
   - gnome/gtk
@@ -11,7 +9,7 @@ core: (small and smaller)
   - win/ole/com/whatever-the-heck
 
 
-ancillary:
+### ancillary:
 - %extensions [mechanism/patterns]
 - * examples : tests
   - www features [es5]
@@ -21,7 +19,7 @@ ancillary:
 - bindings : pattern/s [what does swig not do?]
 
 
-%extensions:
+#### %extensions:
 - www dialogs
   - * alert, confirm, prompt
   - * file choose/download - accepts : mime-types [from surf, chromium, ietf]
@@ -66,6 +64,7 @@ ancillary:
 
 
 [1] https://www.chromium.org/for-testers/bug-reporting-guidelines/uncaught-securityerror-failed-to-read-the-localstorage-property-from-window-access-is-denied-for-this-document
+
 [2] https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API/Writing_WebSocket_servers
 
 
