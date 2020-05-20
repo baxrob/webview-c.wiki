@@ -11,7 +11,7 @@
 
 ### ancillary:
 - %extensions [mechanism/patterns]
-- * examples : tests
+- ~ examples : tests
   - www features [es5]
   - build mechanisms
   - boilerplate, scaffolding
@@ -21,10 +21,10 @@
 
 #### %extensions:
 - www dialogs
-  - * alert, confirm, prompt
-  - * file choose/download - accepts : mime-types [from surf, chromium, ietf]
-  - * usermedia/etc permissions
-- * mshtml api
+  - ~ alert, confirm, prompt
+  - ~ file choose/download - accepts : mime-types [from surf, chromium, ietf]
+  - ~ usermedia/etc permissions
+- ~ mshtml api
 - sys win mgt
   - fullscreen
   - tray/bar integration
@@ -32,12 +32,12 @@
   - bg/alpha
   - chrome/decoration/opts : resize-targets, corner-radius, etc?
 - diagnotic related
-  - * js console intercept/redirect
+  - ~ js console intercept/redirect
   - ua devtools avaiability & mgt
   - sys console interoperation
 - read/write related
   - file/os ops (bridging)
-  - * www ops [open/download location, defaulting]
+  - ~ www ops [open/download location, defaulting]
   - www storage [eg, safari 7-day expiry.., [1]]
 - ui i/o related
   - txary, input, form-ctrl : focus mgt
@@ -47,13 +47,13 @@
   - fonts : availability, load timing
 
 - packaging
-  - * www (b64, xxd, bundled/ing)
+  - ~ www (b64, xxd, bundled/ing)
   - app/sys
 
 - backends
   - civet
-  - * quark
-  - * minimal ws [2]
+  - ~ quark
+  - ~ minimal ws [2]
   - supercollider ?
 
 - future "host UAs"
