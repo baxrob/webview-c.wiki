@@ -4,7 +4,7 @@
 separation/s of concerns:
 
 core: (small and smaller)
-- c [++, go, build/sys/ci-related]
+- c [++, build/sys/ci-related]
 - "windowings" (ever in motion)
   - gnome/gtk
   - mac/nextstep/uikit/watchkit
@@ -12,21 +12,21 @@ core: (small and smaller)
 
 
 ancillary:
-- %extensions
-- docs
-- examples : tests
-  - www features
+- %extensions [mechanism/patterns]
+- * examples : tests
+  - www features [es5]
   - build mechanisms
   - boilerplate, scaffolding
-- bindings [what does swig not do?]
+- docs
+- bindings : pattern/s [what does swig not do?]
 
 
 %extensions:
 - www dialogs
-  - alert, confirm, prompt
-  - file choose/download - accepts : mime-types [from surf, chromium, ietf]
-  - usermedia/etc permissions
-- mshtml api
+  - * alert, confirm, prompt
+  - * file choose/download - accepts : mime-types [from surf, chromium, ietf]
+  - * usermedia/etc permissions
+- * mshtml api
 - sys win mgt
   - fullscreen
   - tray/bar integration
@@ -34,26 +34,38 @@ ancillary:
   - bg/alpha
   - chrome/decoration/opts : resize-targets, corner-radius, etc?
 - diagnotic related
-  - js console intercept/redirect
+  - * js console intercept/redirect
   - ua devtools avaiability & mgt
   - sys console interoperation
 - read/write related
   - file/os ops (bridging)
-  - www ops [open/download location, defaulting]
-  - www storage [eg, safari 7-day expiry..]
-- packaging
-  - www (b64, xxd, bundled/ing)
-  - app/sys
+  - * www ops [open/download location, defaulting]
+  - www storage [eg, safari 7-day expiry.., [1]]
 - ui i/o related
   - txary, input, form-ctrl : focus mgt
   - kbd : re sys/reserved
   - input method editor/s
   - axy/a11y
-  - fonts  : availability, load timing
-- qt-webkit ...
-- installed browsers
-- n-parallel browser / driver / etc
+  - fonts : availability, load timing
+
+- packaging
+  - * www (b64, xxd, bundled/ing)
+  - app/sys
+
 - backends
   - civet
-  - quark
-  - minimal ws [https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API/Writing_WebSocket_servers]
+  - * quark
+  - * minimal ws [2]
+  - supercollider ?
+
+- future "host UAs"
+  - ios, android targets [mine cordova, etc..?]
+  - qt-webkit, etc?
+  - installed browsers [n-parallel test tool]
+  - web-driver, moz, etc, headless ?
+
+
+[1] https://www.chromium.org/for-testers/bug-reporting-guidelines/uncaught-securityerror-failed-to-read-the-localstorage-property-from-window-access-is-denied-for-this-document
+[2] https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API/Writing_WebSocket_servers
+
+
