@@ -1,16 +1,18 @@
 
-## separation/s of concerns:
+## separation/s of concerns ? 
+
+[ ~ : interest ]
 
 ### core: (small and smaller)
 - c [++, build/sys/ci-related]
 - "windowings" (ever in motion)
   - gnome/gtk
   - mac/nextstep/uikit/watchkit
-  - win/ole/com/whatever-the-heck
+  - win/ole/com/whatever-the-heck (x2 - ms/chrome edge)
 
 
 ### ancillary:
-- %extensions [mechanism/patterns]
+- %extensions [mechanism/pattern/protocol/schema/policy]
 - ~ examples : tests
   - www features [es5]
   - build mechanisms
@@ -19,10 +21,11 @@
 - bindings : pattern/s [what does swig not do?]
 
 
-#### %extensions:
+#### %extensions (mappings to [[x_api]]):
 - www dialogs
   - ~ alert, confirm, prompt
-  - ~ file choose/download - accepts : mime-types [from surf, chromium, ietf]
+  - ~ http auth
+  - ~ file choose/download - accepts : mime-types [from surf, chromium, moz, iana]
   - ~ usermedia/etc permissions
 - ~ mshtml api
 - sys win mgt
@@ -43,7 +46,7 @@
   - txary, input, form-ctrl : focus mgt
   - kbd : re sys/reserved
   - input method editor/s
-  - axy/a11y
+  - axy/a11y / loc/i18n/l10n
   - fonts : availability, load timing
 
 - packaging
