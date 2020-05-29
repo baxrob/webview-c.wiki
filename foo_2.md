@@ -36,7 +36,7 @@
   - chrome/decoration/opts : resize-targets, corner-radius, etc?
 - diagnotic related
   - ~ js console intercept/redirect
-  - ua devtools avaiability & mgt
+  - ua devtools availability & mgt
   - sys console interoperation
 - read/write related
   - file/os ops (bridging)
@@ -47,7 +47,7 @@
   - kbd : re sys/reserved
   - input method editor/s
   - axy/a11y / loc/i18n/l10n
-  - fonts : availability, load timing
+  - ~ fonts : availability, load timing
 
 - packaging
   - ~ www (b64, xxd, bundled/ing)
