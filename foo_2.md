@@ -48,6 +48,7 @@
   - input method editor/s
   - axy/a11y / loc/i18n/l10n
   - ~ fonts : availability, load timing
+  - ~ print()
 
 - packaging
   - ~ www (b64, xxd, bundled/ing)
@@ -58,6 +59,7 @@
   - ~ quark
   - ~ minimal ws [2]
   - supercollider ?
+  - janus, etc ?
 
 - future "host UAs"
   - ios, android targets [mine cordova, etc..?]
