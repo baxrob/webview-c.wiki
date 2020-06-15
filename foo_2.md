@@ -47,7 +47,7 @@
   - kbd : re sys/reserved
   - input method editor/s
   - loc/i18n/l10n
-  - ~ axy/a11y 
+  - ~ axy/a11y wcag/aria
   - ~ fonts : availability, load timing
   - ~ print()
 
