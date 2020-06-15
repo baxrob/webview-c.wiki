@@ -57,7 +57,7 @@
 
 - backends
   - civet
-  - ~ quark
+  - ~ quark - http-get only
   - ~ minimal ws [2]
   - supercollider ?
   - janus, etc ?
