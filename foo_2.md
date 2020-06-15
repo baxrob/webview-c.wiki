@@ -18,7 +18,7 @@
   - build mechanisms
   - boilerplate, scaffolding
 - docs
-- bindings : pattern/s [what does swig not do?]
+- bindings : pattern/s [what does swig.org not do?]
 
 
 #### %extensions (mappings to [[x_api]]):
@@ -46,7 +46,8 @@
   - txary, input, form-ctrl : focus mgt
   - kbd : re sys/reserved
   - input method editor/s
-  - axy/a11y / loc/i18n/l10n
+  - ~ axy/a11y 
+  - loc/i18n/l10n
   - ~ fonts : availability, load timing
   - ~ print()
 
