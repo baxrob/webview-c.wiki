@@ -46,8 +46,8 @@
   - txary, input, form-ctrl : focus mgt
   - kbd : re sys/reserved
   - input method editor/s
-  - ~ axy/a11y 
   - loc/i18n/l10n
+  - ~ axy/a11y 
   - ~ fonts : availability, load timing
   - ~ print()
 
