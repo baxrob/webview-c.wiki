@@ -46,9 +46,10 @@
   - txary, input, form-ctrl : focus mgt
   - kbd : re sys/reserved
   - input method editor/s
+  - clipboard interactions
   - loc/i18n/l10n
   - ~ axy/a11y wcag/aria
-  - ~ fonts : availability, load timing
+  - ~ fonts : availability, load timing [FontFace fallbacks]
   - ~ print()
 
 - packaging
@@ -67,10 +68,13 @@
   - qt-webkit, etc?
   - installed browsers [n-parallel test tool]
   - web-driver, moz, etc, headless ?
+  - extensions-api[3] integrations ?
 
 
 [1] https://www.chromium.org/for-testers/bug-reporting-guidelines/uncaught-securityerror-failed-to-read-the-localstorage-property-from-window-access-is-denied-for-this-document
 
 [2] https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API/Writing_WebSocket_servers
+
+[3] https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API
 
 
