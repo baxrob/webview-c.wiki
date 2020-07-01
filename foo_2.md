@@ -1,7 +1,9 @@
 
 ## separation/s of concerns ? 
 
-[ ~ : interest ]
+[ distilled from #168 and #305 ]
+
+[ ~ : my near-term interests ]
 
 ### core: (small and smaller)
 - c [++, build/sys/ci-related]
@@ -45,8 +47,8 @@
 - ui i/o related
   - txary, input, form-ctrl : focus mgt
   - kbd : re sys/reserved
-  - input method editor/s
   - clipboard interactions
+  - input method editor/s
   - loc/i18n/l10n
   - ~ axy/a11y wcag/aria
   - ~ fonts : availability, load timing [FontFace fallbacks]
