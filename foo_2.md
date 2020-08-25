@@ -31,11 +31,12 @@
   - ~ usermedia/etc permissions
 - ~ mshtml api
 - sys win mgt
-  - fullscreen
+  - ~ fullscreen
   - tray/bar integration
   - notifications [vs www]
   - bg/alpha
   - chrome/decoration/opts : resize-targets, corner-radius, etc?
+  - ~ mswin top-bar color
 - diagnotic related
   - ~ js console intercept/redirect
   - ua devtools availability & mgt
@@ -46,8 +47,8 @@
   - www storage [eg, safari 7-day expiry.., [1]]
 - ui i/o related
   - txary, input, form-ctrl : focus mgt
-  - kbd : re sys/reserved
-  - clipboard interactions
+  - ~ kbd : re sys/reserved
+  - ~ clipboard interactions
   - input method editor/s
   - loc/i18n/l10n
   - ~ axy/a11y wcag/aria

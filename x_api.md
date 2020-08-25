@@ -4,6 +4,7 @@ très beau
 ```
 typedef void *webview_t;
 
+
 WEBVIEW_API webview_t webview_create(int debug, void *window);
 
 WEBVIEW_API void webview_destroy(webview_t w);
@@ -11,6 +12,7 @@ WEBVIEW_API void webview_destroy(webview_t w);
 WEBVIEW_API void webview_run(webview_t w);
 
 WEBVIEW_API void webview_terminate(webview_t w);
+
 
 WEBVIEW_API void webview_dispatch(
     webview_t w, 
@@ -31,6 +33,7 @@ WEBVIEW_API void webview_set_size(
     webview_t w, int width, int height, int hints
 );
 
+
 WEBVIEW_API void webview_navigate(webview_t w, const char *url);
 
 WEBVIEW_API void webview_init(webview_t w, const char *js);
@@ -40,11 +43,18 @@ WEBVIEW_API void webview_eval(webview_t w, const char *js);
 WEBVIEW_API void webview_bind(
     webview_t w,
     const char *name,
-    void (*fn)(const char *seq, const char *req, void *arg),
+    void (*fn)(
+        const char *seq,
+        const char *req,
+        void *arg
+    ),
     void *arg
 );
 
 WEBVIEW_API void webview_return(
-    webview_t w, const char *seq, int status, const char *result
+    webview_t w,
+    const char *seq,
+    int status,
+    const char *result
 );
 ```
