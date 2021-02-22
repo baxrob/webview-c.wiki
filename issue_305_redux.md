@@ -74,9 +74,9 @@ Webview remains a single-header, header-only library. For GTK/Cocoa it can be ju
 Go is very opinionanted in its choice of compilers for cgo. That's why on Windows it's safer to build webview as a DLL and link that. 
     DLL will be stored in the repo and always available. This means, webview apps no longer can be distributed as a single executable on Windows. They must contain these additional DLLs. Fortunately, there are bundlers that can unpack executable and its dependencies on the fly, so if you really need this single-exe feature - you can get it, just not out of the box.
 
-[[#mshtml]]
-[[mshtml|#mshtml]]
-[[#ms/chr -edge]]
+[mshtml](#mshtml)
+[[mshtml|issue_305_redux#mshtml]]
+[ms/chr -edge](#mschr -edge)
 [[win-edge|#ms/chr -edge]]
 
 
