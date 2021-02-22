@@ -50,7 +50,7 @@ For each window toolkit there exists at least one corresponding browser engine. 
 I suggest to drop the support of MSHTML, since it's not only hard to maintain, but also hard to use, as it does not match the expectations of a modern web developer.
 
 
-### ms/chr -edge
+### ms/chr-edge
 
 Also, I suggest to be opinionated and provide a graceful fallback for the platforms with more than one supported browser engine. For Windows that would mean using Edge/Chromium (if available), or falling back to EdgeHTML on Windows 10. On Windows 7 an error message should be displayed.
 
@@ -76,8 +76,8 @@ Go is very opinionanted in its choice of compilers for cgo. That's why on Window
 
 [mshtml](#mshtml)
 [[mshtml|issue_305_redux#mshtml]]
-[ms/chr -edge](#mschr -edge)
-[[win-edge|#ms/chr -edge]]
+[ms/chr -edge](#mschr-edge)
+[[win-edge|issue_305_redux#mschr-edge]]
 
 
 ## ci, build, tests
